@@ -1,6 +1,3 @@
-Supported Platforms
-===================
-
 ## Overview
 
 
