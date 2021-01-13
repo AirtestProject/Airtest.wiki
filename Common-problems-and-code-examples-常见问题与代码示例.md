@@ -1,0 +1,2 @@
+- [Common problems and code examples](https://github.com/AirtestProject/Airtest/blob/master/docs/wiki/code/code_example.md)
+- [常见问题与代码示例](https://github.com/AirtestProject/Airtest/blob/master/docs/wiki/code/code_example_zh.md)
